@@ -1,0 +1,113 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&display=swap');
+
+
+
+
+body{
+  font-family: "Inclusive Sans", sans-serif;
+  font-optical-sizing: auto;
+   overflow-x: hidden !important;
+   justify-content: center;
+}
+
+.bell{
+    width: 24px;
+}
+nav{
+    z-index: 10;
+    a{
+        color: white !important;
+    }
+}
+.account{
+     width: 33px;
+     margin-top: -4px !important;
+}
+.hero-box{
+    position: relative;
+    
+}
+.hero-row{
+  height: 800px;
+}
+.hero-img{
+   
+    position: absolute;
+    top: -20%;
+       
+    z-index: 0;
+    
+}
+.heading-1{ 
+   font-size: 64px;
+   font-weight: 500;
+}
+.heading-2{
+      font-size: 54px;
+   font-weight: 500;
+}
+.button-black{
+     background-color: black;
+     color: white;
+     border-radius: 16px;
+     padding: 10px 40px;
+}
+.aboutas-img{
+    width: 90%;
+}
+.heading-3{
+     font-size: 18px;
+   font-weight: 400;
+}
+.ser-img{
+    width: 310px !important; 
+    height: 352px !important;
+}
+.portfolio-box{
+    img{
+        width: 250px;
+    }
+}
+.customizable-img{
+    width: 65%;
+}
+.box{
+    margin-top: 60px !important;
+    margin-bottom: 60px !important;
+}
+
+
+
+  @media (max-width: 576px) {
+     .hero-img {
+        display: none;
+     }
+     hero-row {
+    height: 100%;
+}
+.hero-img-box{
+    display: none;
+}
+  }
+
+ 
+  @media (min-width: 577px) and (max-width: 992px) {
+      .hero-img {
+        display: none;
+        
+     }
+          hero-row {
+    height: 100%;
+}
+.hero-img-box{
+    display: none !important;
+}
+  }
+
+
+
+
+  
+
